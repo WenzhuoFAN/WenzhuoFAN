@@ -33,7 +33,3 @@ A cross-platform AI coding workspace where Claude Code coordinates Codex, DeepSe
 - Developer experience and productivity
 - Cross-platform desktop applications
 - Web services and API integration
-
-## Past Work
-
-[Fiona & Gladys](https://github.com/WenzhuoFAN/Fiona-Gladys_Gal) was a visual novel project built with Ren'Py. Development has ended.
